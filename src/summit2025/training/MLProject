@@ -1,0 +1,11 @@
+name: summit-experiment
+
+docker_env:
+  image: quay.io/nlanda/summit/summit-experiment:latest
+
+entry_points:
+
+    main:
+        parameters:
+            path: str
+        command: "uv -n run -m summit2025.training.main --input_data_path {path}"
